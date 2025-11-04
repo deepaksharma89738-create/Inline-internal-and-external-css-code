@@ -1,0 +1,65 @@
+                        /*element selector*/
+div{                           
+    color: brown;
+    padding: 20px;
+}
+span{
+    background-color: aqua;
+    color: blue;
+    font-size: 20px;
+    margin: 10px;
+}
+table{
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+th{
+    border: 2px solid black;
+    padding: 10px;
+    background-color: blue;
+}
+td{
+    border: 2px solid black;
+    padding: 10px;
+    background-color: lavender;
+}
+                          
+                        /*id selector*/
+#first{               
+    background-color: yellow;
+}
+
+                        /*class selector*/
+
+.sec{
+    background-color: red;
+}
+
+                            /*universal selector*/
+* {                          
+    background-color: pink;   
+}
+
+                            /*id selector*/
+#third{                     
+    background-color: orange;
+}
+
+.fourth{
+    background-color: green;
+}
+#fifth{
+    background-color: aqua;
+}
+
+.sixth{
+    background-color: goldenrod;
+}
+
+th.section{
+    background-color: lightblue;
+}
+
+td{
+    background-color: transparent;
+}
